@@ -16,6 +16,6 @@
   "license": "GPL-3.0-or-later",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
-    "hardhat": "^2.29.2"
+    "hardhat": "^2.30.0"
   }
 }
